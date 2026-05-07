@@ -1,4 +1,4 @@
-
+steal the brainrot base Scripts secure is the best steal the brainrot base Script, featuring invisibility and infinite resources. Safe and powerful
 
 
 
